@@ -51,6 +51,16 @@ if (body.classList.contains('always-scrolled')) {
   });
 }
 
+const burgerBtn = document.querySelector('.footer-burger');
+const footerContent = document.querySelector('.footer-content');
+
+if (burgerBtn && footerContent) {
+  burgerBtn.addEventListener('click', () => {
+    const isOpen = footerContent.classList.toggle('is-open');
+    burgerBtn.setAttribute('aria-expanded', isOpen);
+  });
+}
+
 // --- JSON-DATEN LADEN: INDEX / GRID ---
 const gridContainer = document.querySelector('.grid-container');
 if (gridContainer) { // Nur ausführen, wenn auf der Grid-Seite

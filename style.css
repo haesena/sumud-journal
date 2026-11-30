@@ -404,6 +404,10 @@ footer nav a {
   color: inherit;
 }
 
+.footer-burger {
+  display: none;
+}
+
 /* Grundstil für den Text und den Trennstrich im Button */
 #lang-toggle span {
     transition: opacity 0.2s ease, font-weight 0.2s ease;
@@ -474,12 +478,32 @@ ul {
     padding-right: 1.5rem;
   }
 
+  p.general, .legal-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    font-size: 1  xrem;
+  }
+
+  .textsite-title {
+    text-align: center;
+  }
+
+  .textsite-title, #jahresausgaben_container {
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 6rem;
+  }
+
   #article-content p, #article-content p.author, #article-content p.lead {
   font-size: 1rem;
   margin-bottom: 0.1rem;
   margin-top: 0;
   }
 
+  #article-content h1 {
+  font-size: calc(0.9rem + 5vw);
+}
+  
   .subtitle {
     font-size: 1.1rem;
   }
@@ -497,6 +521,34 @@ ul {
   header.scrolled .magazinesubtitle {
     display: block;
     letter-spacing: 5px;
+  }
+
+  footer {
+    padding: 0 0 10px 0;
+  }
+
+  .footer-burger {
+    display: block;
+    margin: auto;
+    padding-top: 0;
+    padding-bottom: 0;
+    font-size: 2rem;
+    color: var(--positive-color);
+  }
+
+  .footer-content {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .footer-content.is-open,
+  .footer-content.is-open nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 1rem;
   }
 
   .grid-container {
